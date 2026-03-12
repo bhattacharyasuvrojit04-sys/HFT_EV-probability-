@@ -1,0 +1,5 @@
+SYMBOL = 'btcusdt'
+QTY = 0.01
+FEE_RATE = 0.001 #0.1%
+SLIPPAGE_BPS = 1 #1 bps
+LATENCY_MS = 50
